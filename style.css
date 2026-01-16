@@ -1,0 +1,168 @@
+
+body{
+    margin:0;
+    font-family:"Cairo",sans-serif;
+    background:#ffffff;
+    color:#FF87CA;
+    direction:rtl;
+}
+
+/* رأس الصفحة */
+header{
+    background:#FF87CA;
+    color:#ffffff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+header .logo{
+    font-size:22px;
+    font-weight:bold;
+    color:#ffffff;
+}
+nav ul{
+list-style:none;
+display:flex;
+gap:25px;
+margin:0;
+padding:0
+}
+nav a{
+color:#fff;
+text-decoration:none;
+font-weight:500;
+transition:.3s
+}
+nav a:hover{
+color:#ffffff
+}
+.hero {
+    position: relative;
+    height: 600px;
+    overflow: hidden;
+}
+
+.slideshow {
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:1000px;
+}
+
+.slide {
+    width:100%;
+    height:100%;
+    position:absolute;
+    top:0;
+    left:0;
+    object-fit: cover;
+    opacity:0;
+    transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+    opacity:4;
+}
+.hero-text {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #7a0000;
+}
+
+/* قائمة الأطباق */
+.menu{
+text-align:center;
+padding:80px 20px;
+}
+.menu h1{
+width: 100%;
+height: 30%;
+margin-top:-5% ;
+font-size:50px;
+margin-bottom:40px;
+color:#c5c5c5;
+background-color:#FF87CA;
+}
+.menu-items{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+.item{
+    background:#FFC4E1;
+    border:1px solid #ffffff;
+    border-radius:10px;
+    width:260px;
+    padding:15px;
+    box-shadow:0 2px 6px rgb(247, 247, 247);
+    transition:transform .3s;
+}
+.item:hover{
+transform:translateY(-5px)
+}
+.item img{
+width:100%;
+border-radius:10px
+}
+.item h3{
+margin:10px 0 5px;
+color:#ffffff
+}
+.item span{
+color:#ffffff;
+font-weight:bold
+}
+
+/* قسم قصتنا */
+.about{
+text-align:center;
+padding:80px 20px;
+background:#99608c;
+}
+.about h2{
+margin-bottom:30px;
+color: #ffffff;
+}
+.about p{
+max-width:600px;
+margin:auto;
+font-size:18px;
+line-height:1.6;
+color: #ffffff;
+}
+
+/* قسم التواصل
+.contact{
+text-align:center;padding:80px 20px}
+.contact h2{margin-bottom:30px}
+form{max-width:500px;margin:auto;display:flex;flex-direction:column;gap:15px}
+input,textarea{padding:12px;border:1px solid #ccc;border-radius:5px;font-family:inherit}
+button[type=submit]{background:#000;color:#cac8c8;border:none;padding:12px;border-radius:5px;cursor:pointer;transition:.3s}
+button[type=submit]:hover{background:#ffffff;color:#000}
+.social{margin-top:20px;display:flex;justify-content:center;gap:15px}
+.social a{color:#ffffff;text-decoration:none;font-weight:600;transition:.3s}
+.social a:hover{color:#ffffff} */
+
+/* التذييل */
+footer{
+    background:#c9c7c7;
+    color:#fff;
+    text-align:center;
+    padding:15px;
+    font-size:14px}
+
+/* Responsive */
+@media(max-width:768px){
+    .hero{padding:100px 20px;background-attachment:scroll}
+    nav ul{gap:12px}
+    .menu-items{flex-direction:column;align-items:center}
+}
